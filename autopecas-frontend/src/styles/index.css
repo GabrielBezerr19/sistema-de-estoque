@@ -1,0 +1,13 @@
+/* src/styles/index.css */
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#root {
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #f8f9fa;
+}
